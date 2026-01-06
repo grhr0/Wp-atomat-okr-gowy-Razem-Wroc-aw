@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Figtree", sans-serif;
+  --color-primary: #720546;
+  --color-text: #1D1B20;
+
+  /* Custom approximate gradients if needed, or use utilities */
+}
+
+/* Base styles */
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  margin: 0;
+}
